@@ -18,7 +18,7 @@ or no alert for if you're still within budget.
 
 ## Tech Stack
 
-- **Language:** Bash / Java / etc.
+- **Language:** Java
 - **Libraries:** any external dependencies
 - **External tools:** cron, curl, APIs, etc.
 
@@ -28,8 +28,8 @@ Step-by-step: how does someone who just cloned your repo get it
 running?
 
 ```bash
-git clone https://github.com/you/your-project
-cd your-project
+git clone https://github.com/Hiitsphil/Budgeting-Prroject
+cd Budgeting-Prroject
 ./install.sh   # or whatever
 ```
 
