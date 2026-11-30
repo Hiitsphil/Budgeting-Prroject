@@ -13,7 +13,7 @@ public class Budget {
     private double remainingBudget;
     private ArrayList<Double> expenses;
     private ArrayList<Transaction> transactions;
-    private String month;
+    private final String month;
     private boolean hasCalledEndMonth = false;
 
     public Budget(double budget, String month) {
