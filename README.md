@@ -2,7 +2,9 @@
 
 A budgeting file that helps you track spending.
 
-![Demo_Video](newVid.mp4)
+![Demo_Video](https://youtu.be/DIOF8tF2Hg0)
+### If the above link doesn't work
+- Demo video: https://youtu.be/DIOF8tF2Hg0
 
 ## The Problem
 
