@@ -132,7 +132,7 @@ Then you can create a budget using this template:
 
 
 
-![Eisenhower diagram](eisenhowerMatrix.jpg)
+![Eisenhower diagram](src\eisenhowerMatrix.jpg)
 
 ## Tech Stack
 
