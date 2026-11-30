@@ -1,10 +1,10 @@
 package src;
 public class Transaction {
-    private String objectName;
-    private double amount;
-    private int date;
-    private int count;
-    private String type;
+    private final String objectName;
+    private final double amount;
+    private final int date;
+    private final int count;
+    private final String type;
 
     public Transaction(String objectName, double amount, int date, int count, String type) {
         this.objectName = objectName;
