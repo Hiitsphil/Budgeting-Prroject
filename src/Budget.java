@@ -34,7 +34,9 @@ public class Budget {
     /*
      * Prompts the user for confirmation before adding a purchase to the budget.
      * @return true if the user confirms, false otherwise.
-     * This method is called before adding a purchase or refund to the budget to ensure that the user wants to proceed with the action. It reads the user's input and checks if it is 'Y' or 'N', returning true for 'Y' and false for 'N'. If the input is invalid, it prompts the user again 
+     * This method is called before adding a purchase or refund to the budget to ensure that the user wants to proceed with the action. 
+        * It reads the user's input and checks if it is 'Y' or 'N', returning true for 'Y' and false for 'N'. 
+        * If the input is invalid, it prompts the user again 
         * until a valid response is received. Any exceptions during input reading are caught, and an error message 
         * is printed, prompting the user to try again.
      */

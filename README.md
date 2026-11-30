@@ -2,6 +2,8 @@
 
 A budgeting file that helps you track spending.
 
+![Demo_Video](newVid.mp4)
+
 ## The Problem
 
 I want to track my income and spending so I can manage my finances better. 
@@ -133,6 +135,7 @@ Then you can create a budget using this template:
 
 
 ![Eisenhower diagram](src/eisenhowerMatrix.jpg)
+![System Diagram](systemDiagram.drawio.png)
 
 ## Tech Stack
 
